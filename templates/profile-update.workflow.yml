@@ -1,0 +1,20 @@
+name: profile-update
+on:
+  schedule:
+    - cron: "46 18 * * *"  # 23:46 PKT
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Validate automation config
+        run: python3 src/automation_health.py --config config/automation.example.json
+      - name: Run tests
+        run: python3 -m unittest discover -s tests -v
+      # PROFILE_STATS_TOKEN is read from GitHub Actions secrets only.
+      # Never commit a token value to this repository.
