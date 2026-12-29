@@ -59,7 +59,7 @@ python3 -m unittest discover -s tests -v
 See [SETUP.md](SETUP.md). Run `python3 src/setup.py --owner YOUR_GITHUB_USERNAME` and the same daily automation works on your profile. No personal data or secrets are included.
 
 ## Contributors
-- Repository owner - creator and maintainer
+- **ENG. Mashhood Ali** ([@MASHHOOD2019](https://github.com/MASHHOOD2019)) - creator, maintainer and main contributor
 - Fork it, configure your username, and you are the maintainer of your copy
 
 ## Licence
