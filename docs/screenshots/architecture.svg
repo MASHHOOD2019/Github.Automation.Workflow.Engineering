@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520">
+<rect width="1200" height="520" fill="#0b0b0f"/>
+<text x="60" y="70" fill="#ffffff" font-family="sans-serif" font-size="34" font-weight="bold">GitHub Automation Workflow</text>
+<text x="60" y="105" fill="#f5c542" font-family="sans-serif" font-size="18">12-track practice - open-source PRs - nightly profile update</text>
+<g font-family="sans-serif" font-size="19" fill="#ffffff">
+<rect x="60" y="160" width="240" height="110" rx="16" fill="#800000"/><text x="85" y="210">Daily practice</text><text x="85" y="240" font-size="15">7 A-day / 6 B-day</text>
+<rect x="360" y="160" width="240" height="110" rx="16" fill="#1c1c26"/><text x="385" y="210">Evidence collector</text><text x="385" y="240" font-size="15">repos + PRs, no secrets</text>
+<rect x="660" y="160" width="240" height="110" rx="16" fill="#1c1c26"/><text x="685" y="210">Verification gate</text><text x="685" y="240" font-size="15">tests + read-back</text>
+<rect x="940" y="160" width="200" height="110" rx="16" fill="#800000"/><text x="965" y="210">Profile live</text><text x="965" y="240" font-size="15">cache-busted</text>
+<rect x="360" y="340" width="240" height="110" rx="16" fill="#1c1c26"/><text x="385" y="390">Open-source PRs</text><text x="385" y="420" font-size="15">approval before open</text>
+<rect x="660" y="340" width="240" height="110" rx="16" fill="#1c1c26"/><text x="685" y="390">Evening verify</text><text x="685" y="420" font-size="15">repair before midnight</text>
+</g>
+<g stroke="#f5c542" stroke-width="3"><path d="M300 215 H355"/><path d="M600 215 H655"/><path d="M900 215 H935"/><path d="M480 270 V335"/><path d="M780 270 V335"/></g>
+</svg>
