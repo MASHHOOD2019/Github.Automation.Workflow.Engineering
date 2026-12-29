@@ -1,0 +1,34 @@
+{
+  "owner": "YOUR_GITHUB_USERNAME",
+  "display_name": "Your Name",
+  "tagline": "I build AI systems for a living",
+  "tracks_a_day": [
+    "cpp",
+    "python",
+    "javascript",
+    "sql",
+    "ai-automation",
+    "typescript",
+    "cybersecurity"
+  ],
+  "tracks_b_day": [
+    "fastapi-react",
+    "embedded",
+    "linux",
+    "testing",
+    "rust",
+    "cybersecurity"
+  ],
+  "loops": {
+    "daily_practice": "09:42",
+    "open_source_prs": "15:55",
+    "evening_verify": "20:33",
+    "profile_update": "23:46"
+  },
+  "rules": {
+    "cache_bust_images": true,
+    "evidence_only": true,
+    "preserve_design": true,
+    "approval_before_pr": true
+  }
+}
