@@ -1,0 +1,14 @@
+name: daily-practice-plan
+on:
+  schedule: [{cron: "42 4 * * *"}]  # 09:42 PKT, adjust timezone for your country
+  workflow_dispatch:
+permissions: {contents: read}
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python3 src/automation_health.py --config config/automation.json
+      - run: python3 src/daily_plan.py --config config/automation.json
